@@ -6,7 +6,7 @@
 
 ## The Problem
 
-Millions of MoMo users have gained access to digital payments without ever needing a bank account, but access to wealth-building tools like stock market investing remains locked behind complexity. Financial inclusion got them in the door; financial participation still requires a vocabulary and confidence most first-time investors don't have.
+Millions of MoMo users have gained access to digital payments without ever needing a bank account, but access to wealth-building tools like stock market investing remains locked behind complexity. 
 
 MTN has already proven this model works elsewhere in its footprint. In Ghana, MTN MoMo allows users to buy shares directly through a USSD flow, funds are deducted straight from the MoMo wallet, and shares are credited to the user's account. The rails work. But the experience assumes financial literacy most first-time investors don't have.
 
@@ -14,11 +14,9 @@ MTN has already proven this model works elsewhere in its footprint. In Ghana, MT
 
 Tolika brings this model to South Africa, giving users access to JSE-listed shares directly from their MoMo wallet, wrapped in an AI-powered guide that explains the entire investing journey in plain language, before, during, and after a purchase.
 
-This isn't just a transaction layer. It's a financial literacy layer built on top of infrastructure that already works.
-
 ## Why This Belongs Inside MoMo
 
-This only works as a mini app, not a standalone product. MoMo already holds the trust, the wallet, and the daily habit of millions of South African users who would never open a separate brokerage account or download a dedicated investing app. By living inside MoMo, we remove every point of friction: no new sign-up, no new KYC, no new place to send money.
+This only works as a mini app, not a standalone product. MoMo already holds the trust, the wallet, and the daily habit of millions of South African users who would never open a separate brokerage account or download a dedicated investing app. 
 
 ## Core Features
 
